@@ -1,7 +1,7 @@
 (function () {
   "use strict";
   // One place for the version: the release folder and the file names are built from it.
-  var VERSION = "1.4.1";
+  var VERSION = "1.4.2";
   var REL = "https://github.com/kanthurijaswanth/samipa/releases/download/v" + VERSION + "/";
   var WIN = { href: REL + "Samipa-" + VERSION + "-Setup.exe", label: "Download for Windows", meta: "Windows 10 and 11 · 79 MB" };
   var DEB = { href: REL + "Samipa-" + VERSION + ".deb", label: "Download for Ubuntu", meta: "Ubuntu / Debian · 104 MB" };
